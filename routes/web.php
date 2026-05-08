@@ -27,6 +27,10 @@ Route::get('/payroll',function(){
 });
 });
 // END ROUTING ADMIN
+Route::middleware(['role:user'])->group(function()  {
+
 Route::get('/attendance', function(){
     return view('user.kehadiran');
+});
+
 });
