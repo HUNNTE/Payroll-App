@@ -11,7 +11,9 @@ class Attendance extends Component
     public $status;
     public function render()
     {
-        return view('livewire.user.attendance');
+        // $attendances = ModelsAttendance::where('user_id', Auth::user()->id)->get();
+        $attendances = ModelsAttendance::all();
+        return view('livewire.user.attendance', compact('attendances'));
     }
     public function save(){
         $this->validate([
