@@ -25,6 +25,7 @@
                     <option value="permit">📋 Izin</option>
                     <option value="absent">❌ Tidak Hadir</option>
                 </select>
+                <button wire:click='save' class="mt-6 w-full bg-emerald-500 hover:bg-emerald-600 text-white font-medium py-3 rounded-2xl transition-colors">Submit</button>
             </div>
         </div>
     </div>
