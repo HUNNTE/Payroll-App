@@ -1,6 +1,8 @@
-# 📦 Nama Project Laravel
+# 📦 Payroll App
 
-Deskripsi singkat tentang project kamu. Jelaskan tujuan aplikasi ini dan fitur utamanya.
+# Aulia Azmi Al Farisy X RPL B
+
+Aplikasi payroll (payroll app) adalah perangkat lunak atau sistem yang dirancang khusus untuk membantu perusahaan menghitung, mengelola, dan memproses gaji karyawan secara otomatis, akurat, dan efisien.
 
 ## 🚀 Requirements
 
